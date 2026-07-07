@@ -1,0 +1,17 @@
+{
+  "name": "solulu-skills",
+  "owner": {
+    "name": "Solulu Studio"
+  },
+  "metadata": {
+    "description": "Solulu Studio's private skill marketplace for Cowork.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "guizang-social-card",
+      "source": "./plugins/guizang-social-card",
+      "description": "Guizang-style social card generator: Xiaohongshu/Rednote carousels, WeChat covers, Live Photo cards, Swiss + editorial layouts."
+    }
+  ]
+}

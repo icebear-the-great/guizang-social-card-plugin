@@ -1,0 +1,10 @@
+{
+  "name": "guizang-social-card",
+  "description": "Generate Guizang-style social card image sets for Xiaohongshu/Rednote, WeChat Official Account covers, and Live Photo motion cards from articles, screenshots, photos, or video. Includes Swiss and editorial-magazine layout systems.",
+  "version": "1.0.0",
+  "author": {
+    "name": "op7418 (packaged for Cowork by Solulu Studio)"
+  },
+  "homepage": "https://github.com/op7418/guizang-social-card-skill",
+  "license": "See skills/guizang-social-card-skill/LICENSE"
+}
