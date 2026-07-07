@@ -10,13 +10,8 @@
   "plugins": [
     {
       "name": "guizang-social-card",
-      "source": {
-        "source": "github",
-        "repo": "op7418/guizang-social-card-skill"
-      },
-      "description": "Guizang-style social card generator: Xiaohongshu/Rednote carousels, WeChat covers, Live Photo cards, Swiss + editorial layouts. Skill by op7418.",
-      "strict": false,
-      "skills": ["./"]
+      "source": "./plugins/guizang-social-card",
+      "description": "Guizang-style social card generator: Xiaohongshu/Rednote carousels, WeChat covers, Live Photo cards, Swiss + editorial layouts. Skill by op7418."
     }
   ]
 }
