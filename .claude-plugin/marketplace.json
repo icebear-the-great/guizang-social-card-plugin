@@ -4,14 +4,19 @@
     "name": "Solulu Studio"
   },
   "metadata": {
-    "description": "Solulu Studio's private skill marketplace for Cowork.",
+    "description": "Solulu Studio's Cowork skill marketplace.",
     "version": "1.0.0"
   },
   "plugins": [
     {
       "name": "guizang-social-card",
-      "source": "./plugins/guizang-social-card",
-      "description": "Guizang-style social card generator: Xiaohongshu/Rednote carousels, WeChat covers, Live Photo cards, Swiss + editorial layouts."
+      "source": {
+        "source": "github",
+        "repo": "op7418/guizang-social-card-skill"
+      },
+      "description": "Guizang-style social card generator: Xiaohongshu/Rednote carousels, WeChat covers, Live Photo cards, Swiss + editorial layouts. Skill by op7418.",
+      "strict": false,
+      "skills": ["./"]
     }
   ]
 }
